@@ -1,0 +1,11 @@
+{
+  "name": "jeu-de-tops",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "start": "node src/serveur.js",
+    "test": "node --test \"test/*.test.js\"",
+    "robots": "node outils/robots.js"
+  }
+}
